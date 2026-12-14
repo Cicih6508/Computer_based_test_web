@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>CBT-AI | Portal Ujian Berbasis Komputer</title>
+  <meta name="theme-color" content="#0b2e6b">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Layar pemuatan awal -->
+  <div id="splash" class="splash" role="status">
+    <div class="splash-mark"><span></span><span></span><span></span></div>
+    <p>Memuat portal CBT-AI</p>
+  </div>
+
+  <!-- Latar gradasi -->
+  <div class="latar" aria-hidden="true"><i></i><i></i><i></i></div>
+
+  <div id="app"></div>
+
+  <!-- Indikator proses, notifikasi, dialog, dan action button -->
+  <div id="sibuk" class="sibuk" hidden role="status"><div class="pemintal kaca"><span></span>Memproses</div></div>
+  <div id="notif" class="notif" aria-live="polite"></div>
+  <dialog id="dialog" class="dialog kaca"></dialog>
+  <div id="aksi" class="aksi"></div>
+
+  <noscript>Aktifkan JavaScript untuk memakai CBT-AI.</noscript>
+  <script src="script.js"></script>
+</body>
+</html>
